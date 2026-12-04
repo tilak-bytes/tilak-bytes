@@ -6,7 +6,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A4EFF,50:1877F2,100:4FC3F7&height=3" width="100%"/>
+---
 
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About Me
 
@@ -19,18 +19,18 @@ I'm **Tilak Verma**, a Software Engineer focused on **Full-Stack Systems**, **Ba
 - Designing deterministic validation engines around structured LLM outputs (**Gemini AI**, **Groq**)
 - Strengthening Data Structures, Algorithms (**C++**), and scalable backend system design
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A4EFF,50:1877F2,100:4FC3F7&height=3" width="100%"/>
+---
 
 ## ✨ Featured Projects
 
 | Project | Highlights & Engineering Focus | Stack | Links |
 | :--- | :--- | :--- | :---: |
-| **SyncBoard** | Real-time collaborative Kanban platform with modular-monolith architecture, **OCC**, Socket.IO presence, RBAC & delta recovery. | `TypeScript` `React` `Node.js` `Socket.IO` `MongoDB` | [Repo](https://github.com/tilak-bytes/SyncBoard) · [Live](https://tilak-bytes.github.io/SyncBoard/) |
-| **InvoiceFlow AI** | Automated PDF invoice extraction & PO matching pairing **Gemini AI structured outputs** with a deterministic validation engine & audit trail. | `JavaScript` `React` `Node.js` `MongoDB` `Gemini AI` | [Repo](https://github.com/tilak-bytes/invoiceflow-ai) · [Live](https://invoiceflow-ai-frontend.vercel.app/) |
+| **SyncBoard** | Real-time collaborative Kanban platform with modular-monolith architecture, **OCC**, Socket.IO presence, RBAC & delta recovery. | `TypeScript` `React` `Node.js` `Socket.IO` `MongoDB` | [Repo](https://github.com/tilak-bytes/SyncBoard)&nbsp;·&nbsp;[Live](https://tilak-bytes.github.io/SyncBoard/) |
+| **InvoiceFlow AI** | Automated PDF invoice extraction & PO matching pairing **Gemini AI structured outputs** with a deterministic validation engine & audit trail. | `JavaScript` `React` `Node.js` `MongoDB` `Gemini AI` | [Repo](https://github.com/tilak-bytes/invoiceflow-ai)&nbsp;·&nbsp;[Live](https://invoiceflow-ai-frontend.vercel.app/) |
 | **E-Commerce RAG Assistant** | Fact-grounded customer support assistant built to **eliminate hallucinations** with domain guardrails, FAISS vector search & verified citations. | `Python` `FastAPI` `React` `FAISS` `Groq` | [Repo](https://github.com/tilak-bytes/ecommerce-rag-chatbot) |
-| **MEDPRO** | Patient-facing healthcare web application designed for clean scheduling and medical workflow management. | `JavaScript` `React` `Node.js` | [Repo](https://github.com/tilak-bytes/MEDPRO) · [Live](https://medpro-patient.vercel.app) |
+| **MEDPRO** | Patient-facing healthcare web application designed for clean scheduling and medical workflow management. | `JavaScript` `React` `Node.js` | [Repo](https://github.com/tilak-bytes/MEDPRO)&nbsp;·&nbsp;[Live](https://medpro-patient.vercel.app) |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A4EFF,50:1877F2,100:4FC3F7&height=3" width="100%"/>
+---
 
 ## 🌐 Connect With Me
 
@@ -52,7 +52,7 @@ I'm **Tilak Verma**, a Software Engineer focused on **Full-Stack Systems**, **Ba
   </a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A4EFF,50:1877F2,100:4FC3F7&height=3" width="100%"/>
+---
 
 ## ⚒️ Tech Stack
 
@@ -64,9 +64,9 @@ I'm **Tilak Verma**, a Software Engineer focused on **Full-Stack Systems**, **Ba
   <b>Applied AI & Real-Time:</b> Gemini AI • Groq (Llama 3.3) • FAISS • RAG Pipelines • Socket.IO
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A4EFF,50:1877F2,100:4FC3F7&height=3" width="100%"/>
+---
 
-## 📊 GitHub & LeetCode Analytics
+## 📊 GitHub Analytics
 
 <p align="center">
   <img width="85%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tilak-bytes&theme=tokyonight" alt="GitHub Profile Details" />
@@ -81,11 +81,7 @@ I'm **Tilak Verma**, a Software Engineer focused on **Full-Stack Systems**, **Ba
   <img width="55%" src="https://streak-stats.demolab.com?user=tilak-bytes&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
-<p align="center">
-  <img width="55%" src="https://leetcard.jacoblin.cool/VermaSolver?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode Stats" />
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A4EFF,50:1877F2,100:4FC3F7&height=3" width="100%"/>
+---
 
 ## 📅 Contribution Calendar
 
@@ -94,5 +90,5 @@ I'm **Tilak Verma**, a Software Engineer focused on **Full-Stack Systems**, **Ba
 </p>
 
 <p align="center">
-  <i>"Code. Engineer. Ship. Repeat."</i>
+  <i>"Great systems aren't rushed — they're architected, tested, and shipped one commit at a time."</i>
 </p>
