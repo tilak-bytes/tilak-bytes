@@ -6,7 +6,7 @@
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/74038190/212750231-f1b5b3f6-6f79-4b9b-bd87-1a8f0c70f1f2.gif" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A4EFF,50:1877F2,100:4FC3F7&height=3" width="100%"/>
 
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About Me
 
@@ -19,7 +19,7 @@ I'm **Tilak Verma**, a Software Engineer focused on **Full-Stack Systems**, **Ba
 - Designing deterministic validation engines around structured LLM outputs (**Gemini AI**, **Groq**)
 - Strengthening Data Structures, Algorithms (**C++**), and scalable backend system design
 
-<img src="https://user-images.githubusercontent.com/74038190/212750231-f1b5b3f6-6f79-4b9b-bd87-1a8f0c70f1f2.gif" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A4EFF,50:1877F2,100:4FC3F7&height=3" width="100%"/>
 
 ## ✨ Featured Projects
 
@@ -30,13 +30,17 @@ I'm **Tilak Verma**, a Software Engineer focused on **Full-Stack Systems**, **Ba
 | **E-Commerce RAG Assistant** | Fact-grounded customer support assistant built to **eliminate hallucinations** with domain guardrails, FAISS vector search & verified citations. | `Python` `FastAPI` `React` `FAISS` `Groq` | [Repo](https://github.com/tilak-bytes/ecommerce-rag-chatbot) |
 | **MEDPRO** | Patient-facing healthcare web application designed for clean scheduling and medical workflow management. | `JavaScript` `React` `Node.js` | [Repo](https://github.com/tilak-bytes/MEDPRO) · [Live](https://medpro-patient.vercel.app) |
 
-<img src="https://user-images.githubusercontent.com/74038190/212750231-f1b5b3f6-6f79-4b9b-bd87-1a8f0c70f1f2.gif" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A4EFF,50:1877F2,100:4FC3F7&height=3" width="100%"/>
 
 ## 🌐 Connect With Me
 
 <p align="center">
   <a href="https://github.com/tilak-bytes">
     <img src="https://skillicons.dev/icons?i=github" height="50"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://leetcode.com/u/VermaSolver/">
+    <img src="https://cdn.simpleicons.org/leetcode/FFA116" height="46"/>
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/tilakverma-engg/">
@@ -48,7 +52,7 @@ I'm **Tilak Verma**, a Software Engineer focused on **Full-Stack Systems**, **Ba
   </a>
 </p>
 
-<img src="https://user-images.githubusercontent.com/74038190/212750231-f1b5b3f6-6f79-4b9b-bd87-1a8f0c70f1f2.gif" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A4EFF,50:1877F2,100:4FC3F7&height=3" width="100%"/>
 
 ## ⚒️ Tech Stack
 
@@ -60,28 +64,28 @@ I'm **Tilak Verma**, a Software Engineer focused on **Full-Stack Systems**, **Ba
   <b>Applied AI & Real-Time:</b> Gemini AI • Groq (Llama 3.3) • FAISS • RAG Pipelines • Socket.IO
 </p>
 
-<img src="https://user-images.githubusercontent.com/74038190/212750231-f1b5b3f6-6f79-4b9b-bd87-1a8f0c70f1f2.gif" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A4EFF,50:1877F2,100:4FC3F7&height=3" width="100%"/>
 
-# 📊 GitHub Analytics
+## 📊 GitHub & LeetCode Analytics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=tilak-bytes&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tilak-bytes&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+  <img width="85%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tilak-bytes&theme=tokyonight" alt="GitHub Profile Details" />
 </p>
 
 <p align="center">
-  <img width="60%" src="https://streak-stats.demolab.com?user=tilak-bytes&theme=tokyonight&hide_border=true" />
+  <img width="42%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tilak-bytes&theme=tokyonight" alt="GitHub Stats" />
+  <img width="42%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tilak-bytes&theme=tokyonight" alt="Repos Per Language" />
 </p>
-
-<img src="https://user-images.githubusercontent.com/74038190/212750231-f1b5b3f6-6f79-4b9b-bd87-1a8f0c70f1f2.gif" width="100%">
-
-## 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tilak-bytes&theme=tokyo-night&hide_border=true"/>
+  <img width="55%" src="https://streak-stats.demolab.com?user=tilak-bytes&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
-<img src="https://user-images.githubusercontent.com/74038190/212750231-f1b5b3f6-6f79-4b9b-bd87-1a8f0c70f1f2.gif" width="100%">
+<p align="center">
+  <img width="55%" src="https://leetcard.jacoblin.cool/VermaSolver?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode Stats" />
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A4EFF,50:1877F2,100:4FC3F7&height=3" width="100%"/>
 
 ## 📅 Contribution Calendar
 
